@@ -40,6 +40,9 @@ updates:
         patterns:
           - "*"
     ignore:
+      # Keep Roslyn aligned with the compiler used by the SDK and examples.
+      - dependency-name: "Microsoft.CodeAnalysis.CSharp*"
+        update-types: ["version-update:semver-minor", "version-update:semver-major"]
       # Pinned to the 2.0.0-beta4 line until the System.CommandLine 2.0 GA API
       # migration is done (InvokeAsync/SetHandler/Argument<T> ctors all changed).
       # Note: semver-major does NOT catch beta4 -> 2.0.x stable (both are major 2),
