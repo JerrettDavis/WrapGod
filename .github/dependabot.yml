@@ -48,6 +48,5 @@ updates:
       # Note: semver-major does NOT catch beta4 -> 2.0.x stable (both are major 2),
       # and the ">= 2.0.0" range does NOT catch 2.0.0-rc.2 because pre-releases
       # sort before their stable counterpart in semver (2.0.0-rc.2 < 2.0.0).
-      # Use patterns:["*"] to ignore ALL versions of System.CommandLine unconditionally.
+      # Omitting versions and update-types ignores all versions unconditionally.
       - dependency-name: "System.CommandLine"
-        patterns: ["*"]
